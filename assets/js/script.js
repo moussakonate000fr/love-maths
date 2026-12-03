@@ -30,7 +30,7 @@ function runGame(gameType) {
 
 if (gameType === "addition") {
     displayAdditionQuestion(num1, num2);
-} else if (gameType === "mutiply") {
+} else if (gameType === "multiply") {
     displayMultiplyQuestion(num1, num2);
 } else {
     alert(`unknown game type: ${gameType}`);
